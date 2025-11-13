@@ -7,12 +7,6 @@ I'm a cloud engineer in waiting, Multidimentional Fine Artist, and a Graphic Art
 
 - 😊 Pronouns: He/him
 - 💡 Fun fact: I'm currently studying at AltSchool Africa [School of Cloud Engineering](https://altschoolafrica.com/schools/engineering) Class of 2025.
-- 🌱 I’m currently learning JavaScript, Reactjs, and Python.
-- 😊 I’m looking for help with open source projects, hackathons, internships, and entry-level opportunities.
 - 💼 Job interests:
 - 📫 You can [view my resume](#) and contact me by emailing Bennyoloch@gmail.com.
 
----
-
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=olloche_icons=true&include_all_commits=true&hide_border=true" alt="olloche's GitHub stats" /> | <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=olloche_count=8&layout=compact&hide_border=true" alt="olloche's GitHub stats" /> |
-| ------------- | ------------- |
